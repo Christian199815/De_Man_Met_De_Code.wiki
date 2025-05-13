@@ -1,0 +1,1 @@
+Stijn en Tom hebben als leerdoel om beter het process bij te houden dus die zijn verantwoordelijk om meerdere keren per week een progressie te updaten in de Wiki.
