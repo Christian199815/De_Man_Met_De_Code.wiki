@@ -23,8 +23,14 @@ We ontwikkelden drie verschillende concepten:
    Visueel vergelijkbaar met het podiumconcept, maar met meer nadruk op parallax scrolling en een ruimtelijk gevoel.
 
 ### Keuze
-Na het presenteren van de concepten besloten we om verder te gaan met **concept 3 (het podiumconcept)**. Volgende week gaan we kleine variaties op dit concept uitwerken.
+Na het presenteren van de concepten besloten we om verder te gaan met **concept 1 (het podiumconcept)**. Volgende week gaan we kleine variaties op dit concept uitwerken.
 
 ---
 
 We zijn enthousiast over de creatieve richting en kijken uit naar de verdere uitwerking!
+
+## Weekverslag 2
+
+Na het maken van meerdere concepten van het podium hebben we dit gepresenteerd, Maarten vond dit concept vet maar wilde toch graag dat we gingen proberen om het backstage idee uit te werken.
+
+David h 
