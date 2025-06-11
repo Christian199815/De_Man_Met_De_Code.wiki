@@ -23,7 +23,7 @@ We ontwikkelden drie verschillende concepten:
    Visueel vergelijkbaar met het podiumconcept, maar met meer nadruk op parallax scrolling en een ruimtelijk gevoel.
 
 ### Keuze
-Na het presenteren van de concepten besloten we om verder te gaan met **concept 1 (het podiumconcept)**. Volgende week gaan we kleine variaties op dit concept uitwerken.
+Na het presenteren van de concepten besloten we om verder te gaan met **concept 3 (het podiumconcept)**. Volgende week gaan we kleine variaties op dit concept uitwerken.
 
 ---
 
